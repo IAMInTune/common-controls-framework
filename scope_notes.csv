@@ -1,0 +1,14 @@
+Framework,Requirements,Effect,Reason
+SOC 2,"PI1.1, PI1.2, PI1.3, PI1.4, PI1.5",Out of scope,Processing Integrity is not in the SOC 2 report
+SOC 2,"P1.1, P2.1, P3.1, P3.2, P4.1, P4.2, P4.3, P5.1, P5.2, P6.1, P6.2, P6.3, P6.4, P6.5, P6.6, P6.7, P7.1, P8.1",Out of scope,Privacy is not in the SOC 2 report
+GDPR,Art. 8,Out of scope,No services aimed at children
+GDPR,Art. 10,Out of scope,No criminal record data
+GDPR,Art. 22,Out of scope,No automated decisions about people
+GDPR,Art. 26,Out of scope,No joint controllers
+GDPR,Art. 27,Out of scope,The Irish office means no EU representative is needed
+GDPR,"Art. 47, Art. 49",Out of scope,Not used for transfers
+HIPAA,164.308(a)(4)(ii)(A),Out of scope,Not a clearinghouse
+HIPAA,"164.314(b)(2), 164.504(f)",Out of scope,Not a health plan or plan sponsor
+HIPAA,"164.404, 164.406, 164.408, 164.506, 164.508, 164.510, 164.512, 164.514(d), 164.520, 164.522, 164.524, 164.526, 164.528, 164.530(a), 164.530(b), 164.530(c), 164.530(d), 164.530(e), 164.530(f), 164.530(g), 164.530(h), 164.530(i), 164.530(j)",Out of scope,"Duty of the pharmacy customer, supported through the contract"
+HIPAA,164.308(a)(1)(ii)(A),Extra work,Risk analysis for health data must be done before launch
+HIPAA,"164.308(b)(1), 164.308(b)(3), 164.314(a)(2)(i), 164.314(a)(2)(iii), 164.504(e)",Extra work,Business associate agreements must be signed before launch

@@ -1,4 +1,6 @@
-# Common controls framework case study
+# Unified control framework case study
+
+Also called a common controls framework.
 
 One set of 102 controls for SOC 2, ISO 27001:2022, GDPR, HIPAA and NIST CSF 2.0, applied to a fictional company. Practice project: the company, findings and dates are all made up.
 

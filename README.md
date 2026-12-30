@@ -59,3 +59,5 @@ Run `python3 readiness.py` for the summary, or `python3 readiness.py "SOC 2"` to
 - A mapping means a control supports a requirement. It does not prove compliance.
 - GDPR and HIPAA duties depend on the facts and need legal review.
 - Based on the rules in force in December 2026. HIPAA Privacy Rule changes apply from July 19, 2027, and new SOC 2 criteria are in draft.
+
+Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
